@@ -13851,7 +13851,7 @@
       "de": "Vielen Dank, erfolgreich gespeichert.",
       "pl": "Dziękujemy, zapisano pomyślnie."
     },
-   {
+    {
       "ident_ios": "sensor_measurements_outdated",
       "ident_android": "sensor_measurements_outdated",
       "ident_webui": "",
@@ -13861,6 +13861,17 @@
       "fr": "Les données de mesure ne sont peut-être plus à jour.",
       "de": "Die Messwerte sind möglicherweise veraltet.",
       "pl": "Pomiary mogą być nieaktualne."
+    },
+    {
+      "ident_ios": "device_time_set_manually",
+      "ident_android": "device_time_set_manually",
+      "ident_webui": "",
+      "en": "Your device's date and time are set manually. Turn on automatic date, time and time zone in System Settings.",
+      "fi": "Laitteesi päivämäärä ja aika on asetettu manuaalisesti. Ota automaattinen päivämäärä, aika ja aikavyöhyke käyttöön järjestelmäasetuksissa.",
+      "sv": "Enhetens datum och tid är inställda manuellt. Aktivera automatiskt datum, automatisk tid och automatisk tidszon i systeminställningarna.",
+      "fr": "La date et l’heure de votre appareil sont réglées manuellement. Activez le réglage automatique de la date, de l’heure et du fuseau horaire dans les paramètres système.",
+      "de": "Datum und Uhrzeit Ihres Geräts sind manuell eingestellt. Aktivieren Sie in den Systemeinstellungen die automatische Einstellung von Datum, Uhrzeit und Zeitzone.",
+      "pl": "Data i godzina na urządzeniu są ustawione ręcznie. Włącz automatyczne ustawianie daty, godziny i strefy czasowej w ustawieniach systemowych."
     }
   ]
 }
