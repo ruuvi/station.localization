@@ -13866,12 +13866,12 @@
       "ident_ios": "device_time_set_manually",
       "ident_android": "device_time_set_manually",
       "ident_webui": "",
-      "en": "Your device's date and time are set manually. Turn on automatic date, time and time zone in System Settings.",
-      "fi": "Laitteesi päivämäärä ja aika on asetettu manuaalisesti. Ota automaattinen päivämäärä, aika ja aikavyöhyke käyttöön järjestelmäasetuksissa.",
-      "sv": "Enhetens datum och tid är inställda manuellt. Aktivera automatiskt datum, automatisk tid och automatisk tidszon i systeminställningarna.",
-      "fr": "La date et l’heure de votre appareil sont réglées manuellement. Activez le réglage automatique de la date, de l’heure et du fuseau horaire dans les paramètres système.",
-      "de": "Datum und Uhrzeit Ihres Geräts sind manuell eingestellt. Aktivieren Sie in den Systemeinstellungen die automatische Einstellung von Datum, Uhrzeit und Zeitzone.",
-      "pl": "Data i godzina na urządzeniu są ustawione ręcznie. Włącz automatyczne ustawianie daty, godziny i strefy czasowej w ustawieniach systemowych."
+      "en": "Your device's date and time are set manually. Turn on automatic date and time in System Settings.",
+      "fi": "Laitteesi päivämäärä ja aika on asetettu manuaalisesti. Ota automaattinen päivämäärä ja aika käyttöön järjestelmäasetuksissa.",
+      "sv": "Enhetens datum och tid är inställda manuellt. Aktivera automatiskt datum och tid i systeminställningarna.",
+      "fr": "La date et l’heure de votre appareil sont réglées manuellement. Activez le réglage automatique de la date et de l’heure dans les paramètres système.",
+      "de": "Datum und Uhrzeit Ihres Geräts sind manuell eingestellt. Aktivieren Sie in den Systemeinstellungen die automatische Einstellung von Datum und Uhrzeit.",
+      "pl": "Data i godzina na urządzeniu są ustawione ręcznie. Włącz automatyczne ustawianie daty i godziny w ustawieniach systemowych."
     }
   ]
 }
