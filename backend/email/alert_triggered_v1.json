@@ -1,0 +1,130 @@
+{
+  "header": {
+    "en": "Ruuvi Station Alert",
+    "fi": "Ruuvi Station -hälytys",
+    "sv": "Ruuvi Station-larm",
+    "de": "Ruuvi Station-Alarm",
+    "fr": "Alerte Ruuvi Station",
+    "pl": "Alert Ruuvi Station"
+  },
+  "subject": {
+    "en": "{{sensorName}}: {{condition}}",
+    "fi": "{{sensorName}}: {{condition}}",
+    "sv": "{{sensorName}}: {{condition}}",
+    "de": "{{sensorName}}: {{condition}}",
+    "fr": "{{sensorName}} : {{condition}}",
+    "pl": "{{sensorName}}: {{condition}}"
+  },
+  "preheader": {
+    "en": "{{condition}}",
+    "fi": "{{condition}}",
+    "sv": "{{condition}}",
+    "de": "{{condition}}",
+    "fr": "{{condition}}",
+    "pl": "{{condition}}"
+  },
+  "customMessage": {
+    "en": "“{{description}}”",
+    "fi": "”{{description}}”",
+    "sv": "”{{description}}”",
+    "de": "„{{description}}“",
+    "fr": "« {{description}} »",
+    "pl": "„{{description}}”"
+  },
+  "buttonNote": {
+    "en": "Check the latest readings and history:",
+    "fi": "Katso uusimmat mittaukset ja historia:",
+    "sv": "Se de senaste mätvärdena och historiken:",
+    "de": "Sehen Sie die neuesten Messwerte und den Verlauf:",
+    "fr": "Consultez les dernières mesures et l’historique :",
+    "pl": "Sprawdź najnowsze odczyty i historię:"
+  },
+  "button": {
+    "en": "Open in Ruuvi Station",
+    "fi": "Avaa Ruuvi Stationissa",
+    "sv": "Öppna i Ruuvi Station",
+    "de": "In Ruuvi Station öffnen",
+    "fr": "Ouvrir dans Ruuvi Station",
+    "pl": "Otwórz w Ruuvi Station"
+  },
+  "footer": {
+    "en": "You received this email because alerts are enabled for {{sensorName}}.",
+    "fi": "Sait tämän sähköpostin, koska anturin {{sensorName}} hälytykset ovat käytössä.",
+    "sv": "Du fick detta mejl eftersom larm är aktiverade för {{sensorName}}.",
+    "de": "Sie erhalten diese E-Mail, weil Alarme für {{sensorName}} aktiviert sind.",
+    "fr": "Vous recevez cet e-mail car les alertes sont activées pour {{sensorName}}.",
+    "pl": "Otrzymujesz tę wiadomość, ponieważ alerty dla {{sensorName}} są włączone."
+  },
+  "settingsLink": {
+    "en": "View sensor and alert settings",
+    "fi": "Näytä anturi ja hälytysasetukset",
+    "sv": "Visa sensor och larminställningar",
+    "de": "Sensor und Alarmeinstellungen anzeigen",
+    "fr": "Voir le capteur et les réglages d’alerte",
+    "pl": "Zobacz czujnik i ustawienia alertów"
+  },
+  "timeExplanation": {
+    "en": "Times show when Ruuvi Cloud confirmed the alert state, after any alert delay.",
+    "fi": "Ajat kertovat, milloin Ruuvi Cloud vahvisti hälytyksen tilan mahdollisen viiveen jälkeen.",
+    "sv": "Tiderna visar när Ruuvi Cloud bekräftade larmets tillstånd efter eventuell larmfördröjning.",
+    "de": "Die Zeiten zeigen, wann Ruuvi Cloud den Alarmzustand nach einer möglichen Alarmverzögerung bestätigt hat.",
+    "fr": "Les heures indiquent quand Ruuvi Cloud a confirmé l’état de l’alerte, après tout délai d’alerte.",
+    "pl": "Godziny wskazują, kiedy Ruuvi Cloud potwierdził stan alertu po ewentualnym opóźnieniu."
+  },
+  "conditionAboveLimit": {
+    "en": "{{measurement}} is above your configured limit: {{threshold}}",
+    "fi": "{{measurement}} ylittää asettamasi ylärajan: {{threshold}}",
+    "sv": "{{measurement}} är över din inställda gräns: {{threshold}}",
+    "de": "{{measurement}} liegt über Ihrem eingestellten Grenzwert: {{threshold}}",
+    "fr": "{{measurement}} dépasse votre limite configurée : {{threshold}}",
+    "pl": "{{measurement}} przekracza ustawiony górny limit: {{threshold}}"
+  },
+  "conditionBelowLimit": {
+    "en": "{{measurement}} is below your configured limit: {{threshold}}",
+    "fi": "{{measurement}} alittaa asettamasi alarajan: {{threshold}}",
+    "sv": "{{measurement}} är under din inställda gräns: {{threshold}}",
+    "de": "{{measurement}} liegt unter Ihrem eingestellten Grenzwert: {{threshold}}",
+    "fr": "{{measurement}} est sous votre limite configurée : {{threshold}}",
+    "pl": "{{measurement}} jest poniżej ustawionego dolnego limitu: {{threshold}}"
+  },
+  "conditionMovementDetected": {
+    "en": "Movement detected.",
+    "fi": "Liike havaittu.",
+    "sv": "Rörelse upptäckt.",
+    "de": "Bewegung erkannt.",
+    "fr": "Mouvement détecté.",
+    "pl": "Wykryto ruch."
+  },
+  "conditionOffline": {
+    "en": "No new readings for at least {{threshold}}.",
+    "fi": "Ei uusia mittauksia vähintään {{threshold}} aikana.",
+    "sv": "Inga nya mätvärden på minst {{threshold}}.",
+    "de": "Seit mindestens {{threshold}} keine neuen Messwerte.",
+    "fr": "Aucune nouvelle mesure depuis au moins {{threshold}}.",
+    "pl": "Brak nowych odczytów od co najmniej {{threshold}}."
+  },
+  "title": {
+    "en": "Alert triggered",
+    "fi": "Hälytys lauennut",
+    "sv": "Larm utlöst",
+    "de": "Alarm ausgelöst",
+    "fr": "Alerte déclenchée",
+    "pl": "Alert wyzwolony"
+  },
+  "timeLabel": {
+    "en": "Triggered at",
+    "fi": "Lauennut",
+    "sv": "Utlöst",
+    "de": "Ausgelöst am",
+    "fr": "Déclenchée le",
+    "pl": "Wyzwolono"
+  },
+  "readingLabel": {
+    "en": "Reading when triggered",
+    "fi": "Lukema hälytyksen lauetessa",
+    "sv": "Mätvärde när larmet utlöstes",
+    "de": "Messwert bei Auslösung",
+    "fr": "Mesure au déclenchement",
+    "pl": "Odczyt w chwili wyzwolenia"
+  }
+}
