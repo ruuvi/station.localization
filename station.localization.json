@@ -13872,6 +13872,17 @@
       "fr": "La date et l’heure de votre appareil sont réglées manuellement. Activez le réglage automatique de la date et de l’heure dans les paramètres système.",
       "de": "Datum und Uhrzeit Ihres Geräts sind manuell eingestellt. Aktivieren Sie in den Systemeinstellungen die automatische Einstellung von Datum und Uhrzeit.",
       "pl": "Data i godzina na urządzeniu są ustawione ręcznie. Włącz automatyczne ustawianie daty i godziny w ustawieniach systemowych."
+    },
+    {
+      "ident_ios": "history_preparing_export",
+      "ident_android": "history_preparing_export",
+      "ident_webui": "",
+      "en": "Preparing history export",
+      "fi": "Valmistellaan historian vientiä",
+      "sv": "Förbereder export av historik",
+      "fr": "Préparation de l’exportation de l’historique",
+      "de": "Export des Verlaufs wird vorbereitet",
+      "pl": "Przygotowywanie eksportu historii"
     }
   ]
 }
