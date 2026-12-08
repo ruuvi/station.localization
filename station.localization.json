@@ -13883,6 +13883,50 @@
       "fr": "Préparation de l’exportation de l’historique",
       "de": "Export des Verlaufs wird vorbereitet",
       "pl": "Przygotowywanie eksportu historii"
+    },
+    {
+      "ident_ios": "",
+      "ident_android": "",
+      "ident_webui": "demo_mode",
+      "en": "Demo mode",
+      "fi": "Demotila",
+      "sv": "Demoläge",
+      "fr": "Mode démo",
+      "de": "Demo-Modus",
+      "pl": "Tryb demonstracyjny"
+    },
+    {
+      "ident_ios": "",
+      "ident_android": "",
+      "ident_webui": "demo_description",
+      "en": "Explore 3 years of sample data and try changing the settings. Your changes are temporary.",
+      "fi": "Tutustu kolmen vuoden esimerkkidataan ja kokeile muuttaa asetuksia. Muutoksesi ovat tilapäisiä.",
+      "sv": "Utforska tre års exempeldata och prova att ändra inställningarna. Dina ändringar är tillfälliga.",
+      "fr": "Explorez trois ans de données d’exemple et essayez de modifier les paramètres. Vos modifications sont temporaires.",
+      "de": "Erkunden Sie Beispieldaten aus drei Jahren und probieren Sie verschiedene Einstellungen aus. Ihre Änderungen sind vorübergehend.",
+      "pl": "Przejrzyj przykładowe dane z trzech lat i wypróbuj różne ustawienia. Twoje zmiany są tymczasowe."
+    },
+    {
+      "ident_ios": "",
+      "ident_android": "",
+      "ident_webui": "demo_reset",
+      "en": "Reset demo",
+      "fi": "Palauta demo alkutilaan",
+      "sv": "Återställ demon",
+      "fr": "Réinitialiser la démo",
+      "de": "Demo zurücksetzen",
+      "pl": "Zresetuj demo"
+    },
+    {
+      "ident_ios": "",
+      "ident_android": "",
+      "ident_webui": "demo_shop",
+      "en": "Shop",
+      "fi": "Kauppa",
+      "sv": "Butik",
+      "fr": "Boutique",
+      "de": "Shop",
+      "pl": "Sklep"
     }
   ]
 }
