@@ -32,28 +32,28 @@
     "pl": "„{{description}}”"
   },
   "buttonNote": {
-    "en": "Check the latest readings and history:",
-    "fi": "Katso uusimmat mittaukset ja historia:",
-    "sv": "Se de senaste mätvärdena och historiken:",
-    "de": "Sehen Sie die neuesten Messwerte und den Verlauf:",
+    "en": "View the latest readings and history:",
+    "fi": "Katso tuoreimmat mittaustulokset ja historia:",
+    "sv": "Visa de senaste mätvärdena och historiken:",
+    "de": "Sehen Sie sich die neuesten Messwerte und den Verlauf an:",
     "fr": "Consultez les dernières mesures et l’historique :",
-    "pl": "Sprawdź najnowsze odczyty i historię:"
+    "pl": "Zobacz najnowsze odczyty i historię:"
   },
   "button": {
-    "en": "Open in Ruuvi Station",
-    "fi": "Avaa Ruuvi Stationissa",
-    "sv": "Öppna i Ruuvi Station",
-    "de": "In Ruuvi Station öffnen",
-    "fr": "Ouvrir dans Ruuvi Station",
-    "pl": "Otwórz w Ruuvi Station"
+    "en": "Open Ruuvi Station",
+    "fi": "Avaa Ruuvi Station",
+    "sv": "Öppna Ruuvi Station",
+    "de": "Ruuvi Station öffnen",
+    "fr": "Ouvrir Ruuvi Station",
+    "pl": "Otwórz Ruuvi Station"
   },
   "footer": {
-    "en": "You received this email because alerts are enabled for {{sensorName}}.",
-    "fi": "Sait tämän sähköpostin, koska anturin {{sensorName}} hälytykset ovat käytössä.",
-    "sv": "Du fick detta mejl eftersom larm är aktiverade för {{sensorName}}.",
-    "de": "Sie erhalten diese E-Mail, weil Alarme für {{sensorName}} aktiviert sind.",
-    "fr": "Vous recevez cet e-mail car les alertes sont activées pour {{sensorName}}.",
-    "pl": "Otrzymujesz tę wiadomość, ponieważ alerty dla {{sensorName}} są włączone."
+    "en": "You received this message because you enabled an alert for the sensor {{sensorName}}.",
+    "fi": "Sait tämän viestin, koska olet aktivoinut hälytyksen anturille {{sensorName}}.",
+    "sv": "Du fick det här meddelandet eftersom du har aktiverat ett larm för sensorn {{sensorName}}.",
+    "de": "Sie haben diese Nachricht erhalten, weil Sie einen Alarm für den Sensor {{sensorName}} aktiviert haben.",
+    "fr": "Vous avez reçu ce message parce que vous avez activé une alerte pour le capteur {{sensorName}}.",
+    "pl": "Otrzymujesz tę wiadomość, ponieważ masz włączony alert dla czujnika {{sensorName}}."
   },
   "settingsLink": {
     "en": "View sensor and alert settings",
@@ -72,20 +72,20 @@
     "pl": "Godziny wskazują, kiedy Ruuvi Cloud potwierdził stan alertu po ewentualnym opóźnieniu."
   },
   "conditionAboveLimit": {
-    "en": "{{measurement}} is above your configured limit: {{threshold}}",
-    "fi": "{{measurement}} ylittää asettamasi ylärajan: {{threshold}}",
-    "sv": "{{measurement}} är över din inställda gräns: {{threshold}}",
-    "de": "{{measurement}} liegt über Ihrem eingestellten Grenzwert: {{threshold}}",
-    "fr": "{{measurement}} dépasse votre limite configurée : {{threshold}}",
-    "pl": "{{measurement}} przekracza ustawiony górny limit: {{threshold}}"
+    "en": "{{measurement}} has exceeded your upper limit: {{threshold}}",
+    "fi": "{{measurement}} on ylittänyt asettamasi ylärajan: {{threshold}}",
+    "sv": "{{measurement}} har överskridit din övre gräns: {{threshold}}",
+    "de": "{{measurement}} hat Ihren oberen Grenzwert überschritten: {{threshold}}",
+    "fr": "{{measurement}} a dépassé votre seuil supérieur : {{threshold}}",
+    "pl": "{{measurement}} powyżej ustawionego górnego limitu: {{threshold}}"
   },
   "conditionBelowLimit": {
-    "en": "{{measurement}} is below your configured limit: {{threshold}}",
-    "fi": "{{measurement}} alittaa asettamasi alarajan: {{threshold}}",
-    "sv": "{{measurement}} är under din inställda gräns: {{threshold}}",
-    "de": "{{measurement}} liegt unter Ihrem eingestellten Grenzwert: {{threshold}}",
-    "fr": "{{measurement}} est sous votre limite configurée : {{threshold}}",
-    "pl": "{{measurement}} jest poniżej ustawionego dolnego limitu: {{threshold}}"
+    "en": "{{measurement}} has fallen below your lower limit: {{threshold}}",
+    "fi": "{{measurement}} on alittanut asettamasi alarajan: {{threshold}}",
+    "sv": "{{measurement}} har underskridit din nedre gräns: {{threshold}}",
+    "de": "{{measurement}} hat Ihren unteren Grenzwert unterschritten: {{threshold}}",
+    "fr": "{{measurement}} a franchi votre seuil inférieur : {{threshold}}"",
+    "pl": "{{measurement}} poniżej ustawionego dolnego limitu: {{threshold}}"
   },
   "conditionMovementDetected": {
     "en": "Movement detected.",
@@ -96,12 +96,12 @@
     "pl": "Wykryto ruch."
   },
   "conditionOffline": {
-    "en": "No new readings for at least {{threshold}}.",
-    "fi": "Ei uusia mittauksia vähintään {{threshold}} aikana.",
-    "sv": "Inga nya mätvärden på minst {{threshold}}.",
-    "de": "Seit mindestens {{threshold}} keine neuen Messwerte.",
-    "fr": "Aucune nouvelle mesure depuis au moins {{threshold}}.",
-    "pl": "Brak nowych odczytów od co najmniej {{threshold}}."
+    "en": "Time since the last received reading: over {{threshold}}.",
+    "fi": "Aika viimeisimmästä vastaanotetusta mittaustuloksesta: yli {{threshold}}.",
+    "sv": "Tid sedan senaste mottagna mätvärde: över {{threshold}}.",
+    "de": "Zeit seit dem letzten empfangenen Messwert: über {{threshold}}.",
+    "fr": "Temps écoulé depuis la dernière mesure reçue : plus de {{threshold}}.",
+    "pl": "Czas od ostatniego odebranego odczytu: ponad {{threshold}}."
   },
   "title": {
     "en": "Alert triggered",
