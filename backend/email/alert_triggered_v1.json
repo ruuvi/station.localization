@@ -8,12 +8,12 @@
     "pl": "Alert Ruuvi Station"
   },
   "subject": {
-    "en": "{{sensorName}}: {{condition}}",
-    "fi": "{{sensorName}}: {{condition}}",
-    "sv": "{{sensorName}}: {{condition}}",
-    "de": "{{sensorName}}: {{condition}}",
-    "fr": "{{sensorName}} : {{condition}}",
-    "pl": "{{sensorName}}: {{condition}}"
+    "en": "🔴 {{sensorName}}: {{condition}}",
+    "fi": "🔴 {{sensorName}}: {{condition}}",
+    "sv": "🔴 {{sensorName}}: {{condition}}",
+    "de": "🔴 {{sensorName}}: {{condition}}",
+    "fr": "🔴 {{sensorName}} : {{condition}}",
+    "pl": "🔴 {{sensorName}}: {{condition}}"
   },
   "preheader": {
     "en": "{{condition}}",
