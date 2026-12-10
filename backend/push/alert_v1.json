@@ -1,434 +1,434 @@
 {
   "alertTemperatureOver": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperature above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Lämpötila yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperatur över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Température au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperatur über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperatura powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperature is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Lämpötila on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperatur är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Température est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperatur liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperatura jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertTemperatureUnder": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperature below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Lämpötila alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperatur under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Température en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperatur unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperatura poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperature is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Lämpötila on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperatur är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Température est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperatur liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Temperatura jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertTemperatureResolved": {
-    "en": "{{name}}\n\nTemperature alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nLämpötilahälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nTemperaturvarning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte de température résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nTemperaturwarnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert temperatury zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nTemperature alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nLämpötilahälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nTemperaturvarning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte de température a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nTemperaturwarnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert temperatury został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPressureOver": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Pressure above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Paine yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Tryck över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Pression au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Druck über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Ciśnienie powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Pressure is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Paine on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Tryck är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Pression est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Druck liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Ciśnienie jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPressureUnder": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Pressure below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Paine alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Tryck under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Pression en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Druck unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Ciśnienie poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Pressure is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Paine on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Tryck är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Pression est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Druck liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Ciśnienie jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPressureResolved": {
-    "en": "{{name}}\n\nPressure alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nPainehälytys ratkaistu\n\n Nykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nTryckvarning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte de pression résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nDruckwarnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert ciśnienia zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nPressure alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nPainehälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nTryckvarning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte de pression a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nDruckwarnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert ciśnienia został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertHumidityOver": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Humidity above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Kosteus yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Fuktighet över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Humidité au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Feuchtigkeit über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Wilgotność powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Humidity is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Kosteus on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Fuktighet är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Humidité est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Feuchtigkeit liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Wilgotność jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertHumidityUnder": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Humidity below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Kosteus alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Fuktighet under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Humidité en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Feuchtigkeit unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Wilgotność poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Humidity is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Kosteus on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Fuktighet är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Humidité est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Feuchtigkeit liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Wilgotność jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertHumidityResolved": {
-    "en": "{{name}}\n\nHumidity alert resolved\n\n Current reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nKosteushälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nFuktvarning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte d'humidité résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nFeuchtigkeitswarnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert wilgotności zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nHumidity alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nKosteushälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nFuktvarning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte d'humidité a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nFeuchtigkeitswarnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert wilgotności został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertHumidityAbsoluteOver": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absolute Humidity above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absoluuttinen kosteus yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absolut luftfuktighet över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Humidité absolue au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absolute Luftfeuchtigkeit über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Wilgotność bezwzględna powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absolute Humidity is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absoluuttinen kosteus on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absolut luftfuktighet är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Humidité absolue est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absolute Luftfeuchtigkeit liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Wilgotność bezwzględna jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertHumidityAbsoluteUnder": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absolute Humidity below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absoluuttinen kosteus alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absolut luftfuktighet under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Humidité absolue en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absolute Luftfeuchtigkeit unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Wilgotność bezwzględna poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absolute Humidity is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absoluuttinen kosteus on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absolut luftfuktighet är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Humidité absolue est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Absolute Luftfeuchtigkeit liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Wilgotność bezwzględna jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertHumidityAbsoluteResolved": {
-    "en": "{{name}}\n\nAbsolute Humidity alert resolved\n\n Current reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nAbsoluuttisen kosteuden hälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nVarning för absolut luftfuktighet återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte d'humidité absolue résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nWarnung zur absoluten Luftfeuchtigkeit gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert wilgotności bezwzględnej zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nAbsolute Humidity alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nAbsoluuttisen kosteuden hälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nVarning för absolut luftfuktighet har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte d'humidité absolue a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nWarnung zur absoluten Luftfeuchtigkeit wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert wilgotności bezwzględnej został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertDewPointOver": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Dew Point above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Kastepiste yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Daggpunkt över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Point de rosée au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Taupunkt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Punkt rosy powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Dew Point is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Kastepiste on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Daggpunkt är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Point de rosée est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Taupunkt liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Punkt rosy jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertDewPointUnder": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Dew Point below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Kastepiste alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Daggpunkt under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Point de rosée en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Taupunkt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Punkt rosy poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Dew Point is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Kastepiste on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Daggpunkt är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Point de rosée est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Taupunkt liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Punkt rosy jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertDewPointResolved": {
-    "en": "{{name}}\n\nDew Point alert resolved\n\n Current reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nKastepistehälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nDaggpunktsvarning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte point de rosée résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nTaupunktwarnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert punktu rosy zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nDew Point alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nKastepistehälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nDaggpunktsvarning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte de point de rosée a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nTaupunktwarnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert punktu rosy został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertSignalOver": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signaali yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Sygnał powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signaali on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Sygnał jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertSignalUnder": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Sygnał poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signaali on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Signal liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Sygnał jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertSignalResolved": {
-    "en": "{{name}}\n\nSignal alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nSignal-hälytys ratkaistu\n\n Nykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nSignal-varning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte signal résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nSignal-Warnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert sygnału zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nSignal alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nSignaalihälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nSignal-varning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte de signal a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nSignal-Warnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert sygnału został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertMovementDifferentFrom": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Movement detected{{/if}}",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Liikettä havaittu{{/if}}",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Rörelse upptäckt{{/if}}",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Mouvement détecté{{/if}}",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Bewegung erkannt{{/if}}",
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Movement has been detected{{/if}}",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Liikettä on havaittu{{/if}}",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Rörelse har upptäckts{{/if}}",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Un mouvement a été détecté{{/if}}",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Eine Bewegung wurde erkannt{{/if}}",
     "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Wykryto przesunięcie{{/if}}"
   },
   "alertOfflineOver": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Cloud connection lost{{/if}}\n\nSensor has been offline over {{thresholdValue}} {{alertUnit_symbol}}",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Yhteys pilveen katkennut{{/if}}\n\nAnturi on ollut offline-tilassa yli {{thresholdValue}} {{alertUnit_symbol}}",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Molnanslutning förlorad{{/if}}\n\nSensorn har varit offline i över {{thresholdValue}} {{alertUnit_symbol}}",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Connexion au cloud perdue{{/if}}\n\nLe capteur est hors ligne depuis plus de {{thresholdValue}} {{alertUnit_symbol}}",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Cloud-Verbindung verloren{{/if}}\n\nDer Sensor ist seit über {{thresholdValue}} {{alertUnit_symbol}} offline",
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Cloud connection has been lost{{/if}}\n\nSensor has been offline for over {{thresholdValue}} {{alertUnit_symbol}}",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Yhteys pilveen on katkennut{{/if}}\n\nAnturi on ollut offline-tilassa yli {{thresholdValue}} {{alertUnit_symbol}}",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Molnanslutningen har förlorats{{/if}}\n\nSensorn har varit offline i över {{thresholdValue}} {{alertUnit_symbol}}",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}La connexion au cloud a été perdue{{/if}}\n\nLe capteur est hors ligne depuis plus de {{thresholdValue}} {{alertUnit_symbol}}",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Die Cloud-Verbindung wurde unterbrochen{{/if}}\n\nDer Sensor ist seit über {{thresholdValue}} {{alertUnit_symbol}} offline",
     "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Utracono połączenie z chmurą{{/if}}\n\nCzujnik jest offline od ponad {{thresholdValue}} {{alertUnit_symbol}}"
   },
   "alertOfflineResolved": {
-    "en": "{{name}}\n\nCloud connection resolved\n\nSensor is back online.",
-    "fi": "{{name}}\n\nPilviyhteys palautunut\n\nAnturi on jälleen online-tilassa.",
-    "sv": "{{name}}\n\nMolnanslutning åtgärdad\n\nSensorn är åter online.",
-    "fr": "{{name}}\n\nConnexion au cloud rétablie\n\nLe capteur est de nouveau en ligne.",
-    "de": "{{name}}\n\nCloud-Verbindung wiederhergestellt\n\nDer Sensor ist wieder online.",
+    "en": "{{name}}\n\nCloud connection has been restored\n\nSensor is back online.",
+    "fi": "{{name}}\n\nPilviyhteys on palautunut\n\nAnturi on jälleen online-tilassa.",
+    "sv": "{{name}}\n\nMolnanslutningen har återställts\n\nSensorn är åter online.",
+    "fr": "{{name}}\n\nLa connexion au cloud a été rétablie\n\nLe capteur est de nouveau en ligne.",
+    "de": "{{name}}\n\nDie Cloud-Verbindung wurde wiederhergestellt\n\nDer Sensor ist wieder online.",
     "pl": "{{name}}\n\nPrzywrócono połączenie z chmurą\n\nCzujnik jest znów online."
   },
   "alertAqiOver": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Air quality above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Ilmanlaatu yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Luftkvalitet över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Qualité de l'air au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Luftqualität über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Jakość powietrza powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Air quality is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Ilmanlaatu on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Luftkvalitet är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Qualité de l'air est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Luftqualität liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Jakość powietrza jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertAqiUnder": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Air quality below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Ilmanlaatu alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Luftkvalitet under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Qualité de l'air en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Luftqualität unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Jakość powietrza poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Air quality is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Ilmanlaatu on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Luftkvalitet är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Qualité de l'air est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Luftqualität liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Jakość powietrza jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertAqiResolved": {
-    "en": "{{name}}\n\nAir quality alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nIlmanlaatuhälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nLuftkvalitetvarning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte sur la qualité de l’air résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nLuftqualitätWarnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert jakości powietrza zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nAir quality alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nIlmanlaatuhälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nLuftkvalitetvarning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte sur la qualité de l’air a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nLuftqualitätswarnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert jakości powietrza został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertCo2Over": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2 level above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2-taso yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2-nivå över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau de CO2 au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2-Wert über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom CO2 powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2 level is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2-taso on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2-nivå är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau de CO2 est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2-Wert liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom CO2 jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertCo2Under": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2 level below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2-taso alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2-nivå under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau de CO2 en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2-Wert unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom CO2 poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2 level is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2-taso on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2-nivå är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau de CO2 est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}CO2-Wert liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom CO2 jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertCo2Resolved": {
-    "en": "{{name}}\n\nCO2 alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nCO2-hälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nCO2-varning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte de CO2 résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nCO2-Warnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert CO2 zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nCO2 alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nCO2-hälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nCO2-varning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte de CO2 a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nCO2-Warnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert CO2 został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertSoundOver": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Sound level above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Äänitaso yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Ljudnivå över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau sonore au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Schallpegel über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom dźwięku powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Sound level is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Äänitaso on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Ljudnivå är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau sonore est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Schallpegel liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom dźwięku jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertSoundUnder": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Sound level below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Äänitaso alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Ljudnivå under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau sonore en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Schallpegel unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom dźwięku poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Sound level is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Äänitaso on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Ljudnivå är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau sonore est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Schallpegel liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom dźwięku jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertSoundResolved": {
-    "en": "{{name}}\n\nSound level alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nÄänitasohälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nLjudvarning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte sonore résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nSchallpegelwarnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert poziomu dźwięku zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nSound level alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nÄänitasohälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nLjudvarning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte sonore a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nSchallpegelwarnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert poziomu dźwięku został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPm10Over": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1 level above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1-taso yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1-nivå över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM1 au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1-Wert über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM1 powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1 level is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1-taso on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1-nivå är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM1 est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1-Wert liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM1 jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPm10Under": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1 level below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1-taso alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1-nivå under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM1 en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1-Wert unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM1 poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1 level is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1-taso on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1-nivå är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM1 est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM1-Wert liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM1 jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPm10Resolved": {
-    "en": "{{name}}\n\nPM1 alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nPM1-hälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nPM1-varning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte PM1 résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nPM1.0-Warnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert PM1 zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nPM1 alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nPM1-hälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nPM1-varning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte PM1 a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nPM1.0-Warnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert PM1 został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPm25Over": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5 level above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5-taso yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5-nivå över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM2.5 au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5-Wert über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM2.5 powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5 level is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5-taso on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5-nivå är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM2.5 est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5-Wert liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM2.5 jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPm25Under": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5 level below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5-taso alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5-nivå under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM2.5 en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5-Wert unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM2.5 poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5 level is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5-taso on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5-nivå är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM2.5 est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM2.5-Wert liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM2.5 jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPm25Resolved": {
-    "en": "{{name}}\n\nPM2.5 alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nPM2.5-hälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nPM2.5-varning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte PM2.5 résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nPM2.5-Warnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert PM2.5 zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nPM2.5 alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nPM2.5-hälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nPM2.5-varning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte PM2.5 a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nPM2.5-Warnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert PM2.5 został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPm40Over": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4 level above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4-taso yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4-nivå över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM4 au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4-Wert über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM4 powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4 level is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4-taso on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4-nivå är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM4 est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4-Wert liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM4 jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPm40Under": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4 level below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4-taso alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4-nivå under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM4 en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4-Wert unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM4 poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4 level is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4-taso on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4-nivå är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM4 est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM4-Wert liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM4 jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPm40Resolved": {
-    "en": "{{name}}\n\nPM4 alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nPM4-hälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nPM4-varning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte PM4 résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nPM4-Warnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert PM4 zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nPM4 alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nPM4-hälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nPM4-varning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte PM4 a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nPM4-Warnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert PM4 został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPm100Over": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10 level above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10-taso yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10-nivå över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM10 au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10-Wert über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM10 powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10 level is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10-taso on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10-nivå är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM10 est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10-Wert liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM10 jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPm100Under": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10 level below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10-taso alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10-nivå under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM10 en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10-Wert unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM10 poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10 level is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10-taso on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10-nivå är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau PM10 est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}PM10-Wert liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom PM10 jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertPm100Resolved": {
-    "en": "{{name}}\n\nPM10 alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nPM10-hälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nPM10-varning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte PM10 résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nPM10-Warnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert PM10 zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nPM10 alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nPM10-hälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nPM10-varning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte PM10 a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nPM10-Warnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert PM10 został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertVocOver": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC index level above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC-indeksin taso yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC-indexnivå över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau d’indice COV au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC-Indexstufe über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom indeksu LZO powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC index level is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC-indeksin taso on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC-indexnivå är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau d’indice COV est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC-Indexstufe liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom indeksu LZO jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertVocUnder": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC index level below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC-indeksin taso alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC-indexnivå under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau d’indice COV en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC-Indexstufe unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom indeksu LZO poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC index level is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC-indeksin taso on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC-indexnivå är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau d’indice COV est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}VOC-Indexstufe liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom indeksu LZO jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertVocResolved": {
-    "en": "{{name}}\n\nVOC index alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nVOC-indeksin hälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nVOC-indexnivåvarning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte de niveau d’indice COV résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nVOC-Indexstufenwarnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert indeksu LZO zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nVOC index alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nVOC-indeksin hälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nVOC-indexnivåvarning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte de niveau d’indice COV a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nVOC-Indexstufenwarnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert indeksu LZO został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertNoxOver": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx index level above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx-indeksin taso yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx-indexnivå över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau d’indice NOx au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx-Indexstufe über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom indeksu NOx powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx index level is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx-indeksin taso on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx-indexnivå är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau d’indice NOx est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx-Indexstufe liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom indeksu NOx jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertNoxUnder": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx index level below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx-indeksin taso alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx-indexnivå under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau d’indice NOx en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx-Indexstufe unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom indeksu NOx poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx index level is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx-indeksin taso on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx-indexnivå är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau d’indice NOx est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}NOx-Indexstufe liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom indeksu NOx jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertNoxResolved": {
-    "en": "{{name}}\n\nNOx index alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nNOx-indeksin hälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nNOx-indexnivåvarning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte de niveau d’indice NOx résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nNOx-Indexstufenwarnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert indeksu NOx zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nNOx index alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nNOx-indeksin hälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nNOx-indexnivåvarning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte de niveau d’indice NOx a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nNOx-Indexstufenwarnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert indeksu NOx został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertLuminosityOver": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Light level above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Valaistustaso yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Belysningsnivå över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau d’éclairement au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Beleuchtungsstärke über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom jasności powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Light level is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Valaistustaso on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Belysningsnivå är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau d’éclairement est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Beleuchtungsstärke liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom jasności jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertLuminosityUnder": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Light level below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Valaistustaso alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Belysningsnivå under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau d’éclairement en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Beleuchtungsstärke unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom jasności poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Light level is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Valaistustaso on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Belysningsnivå är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Niveau d’éclairement est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Beleuchtungsstärke liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Poziom jasności jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertLuminosityResolved": {
-    "en": "{{name}}\n\nLight level alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nValaistustasohälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nBelysningsnivåvarning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte de niveau d’éclairement résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\neleuchtungsstärkewarnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert poziomu jasności zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nLight level alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nValaistustasohälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nBelysningsnivåvarning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte de niveau d’éclairement a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nBeleuchtungsstärkewarnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert poziomu jasności został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertBatteryOver": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Battery voltage above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Paristojännite yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Batterispänning över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Tension de la pile au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Batteriespannung über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Napięcie baterii powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Battery voltage is above {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Paristojännite on yli {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Batterispänning är över {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Tension de la pile est au-dessus de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Batteriespannung liegt über {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Napięcie baterii jest powyżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertBatteryUnder": {
-    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Battery voltage below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Paristojännite alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Batterispänning under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Tension de la pile en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Batteriespannung unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Napięcie baterii poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Battery voltage is below {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Paristojännite on alle {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Batterispänning är under {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Tension de la pile est en dessous de {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Batteriespannung liegt unter {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\n{{#if alertData}}{{alertData}}{{else}}Napięcie baterii jest poniżej {{thresholdValue}}{{alertUnit_symbol}}{{/if}}\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   },
   "alertBatteryResolved": {
-    "en": "{{name}}\n\nBattery voltage alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nParistojännitehälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
-    "sv": "{{name}}\n\nBatterispänningsvarning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
-    "fr": "{{name}}\n\nAlerte de tension de pile résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
-    "de": "{{name}}\n\nBatteriespannungswarnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
-    "pl": "{{name}}\n\nAlert napięcia baterii zakończony\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
+    "en": "{{name}}\n\nBattery voltage alert has been resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nParistojännitehälytys on ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "sv": "{{name}}\n\nBatterispänningsvarning har återställts\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
+    "fr": "{{name}}\n\nAlerte de tension de pile a été résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
+    "de": "{{name}}\n\nBatteriespannungswarnung wurde behoben\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
+    "pl": "{{name}}\n\nAlert napięcia baterii został rozwiązany\n\nAktualny odczyt wynosi {{currentValue}}{{alertUnit_symbol}}."
   }
 }
