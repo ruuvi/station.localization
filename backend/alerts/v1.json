@@ -160,28 +160,28 @@
     "pl": "Jakość powietrza"
   },
   "aboveLimit": {
-    "en": "{{measurement}} above {{threshold}}",
-    "fi": "{{measurement}} yli {{threshold}}",
-    "sv": "{{measurement}} över {{threshold}}",
-    "de": "{{measurement}} über {{threshold}}",
-    "fr": "{{measurement}} au-dessus de {{threshold}}",
+    "en": "{{measurement}} is above {{threshold}}",
+    "fi": "{{measurement}} on yli {{threshold}}",
+    "sv": "{{measurement}} är över {{threshold}}",
+    "de": "{{measurement}} liegt über {{threshold}}",
+    "fr": "{{measurement}} dépasse {{threshold}}",
     "pl": "{{measurement}} powyżej {{threshold}}"
   },
   "belowLimit": {
-    "en": "{{measurement}} below {{threshold}}",
-    "fi": "{{measurement}} alle {{threshold}}",
-    "sv": "{{measurement}} under {{threshold}}",
-    "de": "{{measurement}} unter {{threshold}}",
-    "fr": "{{measurement}} en dessous de {{threshold}}",
+    "en": "{{measurement}} is below {{threshold}}",
+    "fi": "{{measurement}} on alle {{threshold}}",
+    "sv": "{{measurement}} är under {{threshold}}",
+    "de": "{{measurement}} liegt unter {{threshold}}",
+    "fr": "{{measurement}} est sous {{threshold}}",
     "pl": "{{measurement}} poniżej {{threshold}}"
   },
   "withinLimits": {
-    "en": "{{measurement}} back within limits",
-    "fi": "{{measurement}} taas rajoissa",
-    "sv": "{{measurement}} åter inom gränserna",
-    "de": "{{measurement}} wieder innerhalb der Grenzwerte",
-    "fr": "{{measurement}} de nouveau dans les limites",
-    "pl": "{{measurement}} znów w granicach"
+    "en": "{{measurement}} is back within limits",
+    "fi": "{{measurement}} on taas raja-arvojen sisällä",
+    "sv": "{{measurement}} är åter inom gränserna",
+    "de": "{{measurement}} liegt wieder im Grenzbereich",
+    "fr": "{{measurement}} est de nouveau dans les limites",
+    "pl": "{{measurement}} znów w granicach limitów"
   },
   "unitMinutes": {
     "en": "minutes",
