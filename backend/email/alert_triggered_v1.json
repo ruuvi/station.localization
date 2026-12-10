@@ -84,7 +84,7 @@
     "fi": "{{measurement}} on alittanut asettamasi alarajan: {{threshold}}",
     "sv": "{{measurement}} har underskridit din nedre gräns: {{threshold}}",
     "de": "{{measurement}} hat Ihren unteren Grenzwert unterschritten: {{threshold}}",
-    "fr": "{{measurement}} a franchi votre seuil inférieur : {{threshold}}"",
+    "fr": "{{measurement}} a franchi votre seuil inférieur : {{threshold}}",
     "pl": "{{measurement}} poniżej ustawionego dolnego limitu: {{threshold}}"
   },
   "conditionMovementDetected": {
