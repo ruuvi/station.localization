@@ -17,7 +17,7 @@
   },
   "alertTemperatureResolved": {
     "en": "{{name}}\n\nTemperature alert resolved\n\nCurrent reading is {{currentValue}}{{alertUnit_symbol}}.",
-    "fi": "{{name}}\n\nLämpöhälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
+    "fi": "{{name}}\n\nLämpötilahälytys ratkaistu\n\nNykyinen lukema on {{currentValue}}{{alertUnit_symbol}}.",
     "sv": "{{name}}\n\nTemperaturvarning återställd\n\nNuvarande avläsning är {{currentValue}}{{alertUnit_symbol}}.",
     "fr": "{{name}}\n\nAlerte de température résolue\n\nLa lecture actuelle est {{currentValue}}{{alertUnit_symbol}}.",
     "de": "{{name}}\n\nTemperaturwarnung gelöst\n\nDer aktuelle Messwert ist {{currentValue}}{{alertUnit_symbol}}.",
