@@ -13883,6 +13883,171 @@
       "fr": "Préparation de l’exportation de l’historique",
       "de": "Export des Verlaufs wird vorbereitet",
       "pl": "Przygotowywanie eksportu historii"
+    },
+    {
+      "ident_ios": "mould_risk_index",
+      "ident_android": "mould_risk_index",
+      "ident_webui": "",
+      "en": "Mould risk index",
+      "fi": "Homeriskin indeksi",
+      "sv": "Mögelriskindex",
+      "fr": "Indice de risque de moisissure",
+      "de": "Schimmelrisikoindex",
+      "pl": "Wskaźnik ryzyka pleśni"
+    },
+    {
+      "ident_ios": "mould_risk_very_low",
+      "ident_android": "mould_risk_very_low",
+      "ident_webui": "",
+      "en": "Very low",
+      "fi": "Erittäin matala",
+      "sv": "Mycket låg",
+      "fr": "Très faible",
+      "de": "Sehr niedrig",
+      "pl": "Bardzo niskie"
+    },
+    {
+      "ident_ios": "mould_risk_low",
+      "ident_android": "mould_risk_low",
+      "ident_webui": "",
+      "en": "Low",
+      "fi": "Matala",
+      "sv": "Låg",
+      "fr": "Faible",
+      "de": "Niedrig",
+      "pl": "Niskie"
+    },
+    {
+      "ident_ios": "mould_risk_elevated",
+      "ident_android": "mould_risk_elevated",
+      "ident_webui": "",
+      "en": "Elevated",
+      "fi": "Kohonnut",
+      "sv": "Förhöjd",
+      "fr": "Accru",
+      "de": "Erhöht",
+      "pl": "Podwyższone"
+    },
+    {
+      "ident_ios": "mould_risk_high",
+      "ident_android": "mould_risk_high",
+      "ident_webui": "",
+      "en": "High",
+      "fi": "Korkea",
+      "sv": "Hög",
+      "fr": "Élevé",
+      "de": "Hoch",
+      "pl": "Wysokie"
+    },
+    {
+      "ident_ios": "mould_risk_very_high",
+      "ident_android": "mould_risk_very_high",
+      "ident_webui": "",
+      "en": "Very high",
+      "fi": "Erittäin korkea",
+      "sv": "Mycket hög",
+      "fr": "Très élevé",
+      "de": "Sehr hoch",
+      "pl": "Bardzo wysokie"
+    },
+    {
+      "ident_ios": "mould_risk_unavailable",
+      "ident_android": "mould_risk_unavailable",
+      "ident_webui": "",
+      "en": "Unavailable",
+      "fi": "Ei saatavilla",
+      "sv": "Inte tillgängligt",
+      "fr": "Indisponible",
+      "de": "Nicht verfügbar",
+      "pl": "Niedostępny"
+    },
+    {
+      "ident_ios": "mould_risk_missing_input",
+      "ident_android": "mould_risk_missing_input",
+      "ident_webui": "",
+      "en": "Temperature and relative humidity from the same reading are needed to calculate the index.",
+      "fi": "Indeksin laskemiseen tarvitaan saman mittauksen lämpötila ja suhteellinen kosteus.",
+      "sv": "Temperatur och relativ luftfuktighet från samma mätning behövs för att beräkna indexet.",
+      "fr": "La température et l’humidité relative d’une même mesure sont nécessaires au calcul de l’indice.",
+      "de": "Zur Berechnung werden Temperatur und relative Luftfeuchtigkeit derselben Messung benötigt.",
+      "pl": "Do obliczenia wskaźnika potrzebne są temperatura i wilgotność względna z tego samego pomiaru."
+    },
+    {
+      "ident_ios": "mould_risk_invalid_input",
+      "ident_android": "mould_risk_invalid_input",
+      "ident_webui": "",
+      "en": "The temperature or humidity reading is invalid. Relative humidity must be between 0 and 100%.",
+      "fi": "Lämpötila- tai kosteuslukema on virheellinen. Suhteellisen kosteuden on oltava välillä 0–100 %.",
+      "sv": "Temperatur- eller luftfuktighetsvärdet är ogiltigt. Den relativa luftfuktigheten måste vara mellan 0 och 100 %.",
+      "fr": "La valeur de température ou d’humidité est invalide. L’humidité relative doit être comprise entre 0 et 100 %.",
+      "de": "Der Temperatur- oder Feuchtigkeitswert ist ungültig. Die relative Luftfeuchtigkeit muss zwischen 0 und 100 % liegen.",
+      "pl": "Odczyt temperatury lub wilgotności jest nieprawidłowy. Wilgotność względna musi mieścić się w zakresie 0–100%."
+    },
+    {
+      "ident_ios": "mould_risk_temperature_range",
+      "ident_android": "mould_risk_temperature_range",
+      "ident_webui": "",
+      "en": "The index is available only at temperatures above 0°C and below 50°C (32–122°F). An unavailable index does not indicate low risk.",
+      "fi": "Indeksi on saatavilla vain yli 0 °C:n ja alle 50 °C:n lämpötiloissa (32–122 °F). Puuttuva indeksi ei tarkoita matalaa riskiä.",
+      "sv": "Indexet är endast tillgängligt vid temperaturer över 0 °C och under 50 °C (32–122 °F). Ett saknat index innebär inte låg risk.",
+      "fr": "L’indice est disponible uniquement au-dessus de 0 °C et en dessous de 50 °C (32–122 °F). Un indice indisponible ne signifie pas un risque faible.",
+      "de": "Der Index ist nur bei Temperaturen über 0 °C und unter 50 °C (32–122 °F) verfügbar. Ein fehlender Index bedeutet kein geringes Risiko.",
+      "pl": "Wskaźnik jest dostępny tylko w temperaturze powyżej 0°C i poniżej 50°C (32–122°F). Brak wskaźnika nie oznacza niskiego ryzyka."
+    },
+    {
+      "ident_ios": "mould_risk_inputs",
+      "ident_android": "mould_risk_inputs",
+      "ident_webui": "",
+      "en": "Current conditions",
+      "fi": "Nykyiset olosuhteet",
+      "sv": "Aktuella förhållanden",
+      "fr": "Conditions actuelles",
+      "de": "Aktuelle Bedingungen",
+      "pl": "Aktualne warunki"
+    },
+    {
+      "ident_ios": "mould_risk_scale",
+      "ident_android": "mould_risk_scale",
+      "ident_webui": "",
+      "en": "Higher values mean conditions are more favourable to mould growth.",
+      "fi": "Suurempi arvo tarkoittaa homeen kasvulle suotuisampia olosuhteita.",
+      "sv": "Högre värden betyder att förhållandena är mer gynnsamma för mögeltillväxt.",
+      "fr": "Des valeurs plus élevées indiquent des conditions plus favorables au développement de moisissures.",
+      "de": "Höhere Werte bedeuten günstigere Bedingungen für Schimmelwachstum.",
+      "pl": "Wyższe wartości oznaczają warunki bardziej sprzyjające rozwojowi pleśni."
+    },
+    {
+      "ident_ios": "mould_risk_legend_item",
+      "ident_android": "mould_risk_legend_item",
+      "ident_webui": "",
+      "en": "%1$s: %2$s",
+      "fi": "%1$s: %2$s",
+      "sv": "%1$s: %2$s",
+      "fr": "%1$s : %2$s",
+      "de": "%1$s: %2$s",
+      "pl": "%1$s: %2$s"
+    },
+    {
+      "ident_ios": "index_accessibility",
+      "ident_android": "index_accessibility",
+      "ident_webui": "",
+      "en": "%1$s, %2$s out of %3$d, %4$s",
+      "fi": "%1$s, %2$s / %3$d, %4$s",
+      "sv": "%1$s, %2$s av %3$d, %4$s",
+      "fr": "%1$s, %2$s sur %3$d, %4$s",
+      "de": "%1$s, %2$s von %3$d, %4$s",
+      "pl": "%1$s, %2$s z %3$d, %4$s"
+    },
+    {
+      "ident_ios": "description_text_mould_risk",
+      "ident_android": "description_text_mould_risk",
+      "ident_webui": "",
+      "en": "Estimates how favourable current conditions at this sensor are for mould growth. It does not detect mould. Growth also depends on duration, materials and surface conditions.\\n\\nA falling score does not mean existing mould has disappeared. Colder surfaces may have higher relative humidity than the air at the sensor, so a low score does not rule out mould elsewhere.\\n\\n[title]Understanding the index[/title]\\nThe Ruuvi index ranges from [b]0 to 100[/b]. Higher values mean more favourable conditions for growth. It is a current-conditions indicator, not a probability, a health assessment or an estimate of accumulated mould growth. Brief humidity peaks and sustained dampness can produce the same current score. Use the history graph to see how long conditions persist.\\n\\nThe reference humidity threshold comes from research on wood. The 0–100 mapping and colour bands are Ruuvi product choices, not a validated mould-risk scale. At 20°C, 60% RH gives 0, 70% gives 25, 80% gives 50 and 90% gives 75.\\n\\n[title]What you can do[/title]\\nMonitor sustained elevated readings, reduce excess moisture and investigate persistent dampness. Place the sensor near the area you want to monitor while keeping its ventilation openings clear.\\n\\n[title]Scientific background[/title]\\nThis index differs from the Finnish mould growth model, which uses a 0–6 scale, exposure history and material characteristics.\\n[li][link url=https://research.tuni.fi/buildingphysics/finnish-mould-growth-model/]Finnish mould growth model[/link][/li][li][link url=https://bwk.kuleuven.be/bwf/projects/annex41/protected/data/VTT%20Oct%202007%20Paper%20A41-T4-Fin-07-1.pdf]VTT research: reference humidity threshold, equation 1[/link][/li]",
+      "fi": "Arvioi, kuinka suotuisat nykyiset olosuhteet tämän anturin kohdalla ovat homeen kasvulle. Indeksi ei havaitse hometta. Kasvu riippuu myös olosuhteiden kestosta, materiaaleista ja pintojen olosuhteista.\\n\\nLaskeva arvo ei tarkoita, että olemassa oleva home olisi hävinnyt. Kylmillä pinnoilla suhteellinen kosteus voi olla korkeampi kuin anturin ympäröivässä ilmassa. Matala arvo ei sulje pois hometta muualla.\\n\\n[title]Indeksin tulkinta[/title]\\nRuuvi-indeksin asteikko on [b]0–100[/b]. Suurempi arvo tarkoittaa kasvulle suotuisampia olosuhteita. Arvo ei ole todennäköisyys, terveysarvio eikä arvio kertyneestä homekasvusta. Lyhyt kosteuspiikki ja jatkuva kosteus voivat antaa saman hetkellisen arvon. Tarkista olosuhteiden kesto historiakuvaajasta.\\n\\nKosteuden vertailuraja perustuu puuta koskevaan tutkimukseen. Asteikko ja väriluokat ovat Ruuvin tuotevalintoja, eivät validoitu homeriskin asteikko. Lämpötilassa 20 °C suhteellinen kosteus 60 % antaa arvon 0, 70 % arvon 25, 80 % arvon 50 ja 90 % arvon 75.\\n\\n[title]Toimenpiteet[/title]\\nSeuraa pitkäkestoisia kohonneita arvoja, vähennä liiallista kosteutta ja selvitä jatkuvan kosteuden syy. Aseta anturi lähelle seurattavaa aluetta ja pidä sen ilmanvaihtoaukot vapaina.\\n\\n[title]Tieteellinen tausta[/title]\\nTämä indeksi eroaa suomalaisesta homemallista, joka käyttää asteikkoa 0–6, olosuhdehistoriaa ja materiaalien ominaisuuksia.\\n[li][link url=https://research.tuni.fi/buildingphysics/finnish-mould-growth-model/]Finnish mould growth model[/link][/li][li][link url=https://bwk.kuleuven.be/bwf/projects/annex41/protected/data/VTT%20Oct%202007%20Paper%20A41-T4-Fin-07-1.pdf]VTT (2007)[/link][/li]",
+      "sv": "Uppskattar hur gynnsamma de aktuella förhållandena vid sensorn är för mögeltillväxt. Indexet upptäcker inte mögel. Tillväxt beror även på varaktighet, material och ytförhållanden.\\n\\nEtt sjunkande värde betyder inte att befintligt mögel har försvunnit. Kallare ytor kan ha högre relativ luftfuktighet än luften vid sensorn. Ett lågt värde utesluter inte mögel på andra platser.\\n\\n[title]Förstå indexet[/title]\\nRuuvi-indexet går från [b]0 till 100[/b]. Högre värden betyder gynnsammare tillväxtförhållanden. Det är inte en sannolikhet, hälsobedömning eller uppskattning av ackumulerad mögeltillväxt. Korta fukttoppar och långvarig fukt kan ge samma aktuella värde. Använd historikdiagrammet för att se varaktigheten.\\n\\nReferensgränsen för luftfuktighet kommer från forskning om trä. Skalan och färgklasserna är Ruuvins produktval, inte en validerad mögelriskskala. Vid 20 °C ger 60 % relativ luftfuktighet 0, 70 % ger 25, 80 % ger 50 och 90 % ger 75.\\n\\n[title]Åtgärder[/title]\\nFölj ihållande förhöjda värden, minska överskottsfukt och undersök orsaken till bestående fukt. Placera sensorn nära området du vill övervaka och håll ventilationsöppningarna fria.\\n\\n[title]Vetenskaplig bakgrund[/title]\\nIndexet skiljer sig från den finska mögeltillväxtmodellen, som använder skalan 0–6, exponeringshistorik och materialegenskaper.\\n[li][link url=https://research.tuni.fi/buildingphysics/finnish-mould-growth-model/]Finnish mould growth model[/link][/li][li][link url=https://bwk.kuleuven.be/bwf/projects/annex41/protected/data/VTT%20Oct%202007%20Paper%20A41-T4-Fin-07-1.pdf]VTT (2007)[/link][/li]",
+      "fr": "Estime dans quelle mesure les conditions actuelles au niveau de ce capteur favorisent le développement de moisissures. Cet indice ne détecte pas les moisissures. Leur développement dépend aussi de la durée, des matériaux et des conditions de surface.\\n\\nUne baisse du score ne signifie pas que les moisissures existantes ont disparu. Les surfaces plus froides peuvent présenter une humidité relative supérieure à celle de l’air près du capteur. Un score faible n’exclut pas des moisissures ailleurs.\\n\\n[title]Comprendre l’indice[/title]\\nL’indice Ruuvi va de [b]0 à 100[/b]. Des valeurs plus élevées indiquent des conditions plus favorables au développement. Ce n’est ni une probabilité, ni une évaluation sanitaire, ni une estimation de la croissance cumulée. Un bref pic d’humidité et une humidité persistante peuvent donner le même score instantané. Consultez le graphique historique pour en connaître la durée.\\n\\nLe seuil d’humidité de référence provient de recherches sur le bois. L’échelle et les couleurs sont des choix de produit Ruuvi, pas une échelle validée de risque de moisissure. À 20 °C, une humidité relative de 60 % donne 0, 70 % donne 25, 80 % donne 50 et 90 % donne 75.\\n\\n[title]Actions possibles[/title]\\nSurveillez les valeurs élevées persistantes, réduisez l’excès d’humidité et recherchez les causes d’humidité durable. Placez le capteur près de la zone à surveiller en laissant ses ouvertures de ventilation dégagées.\\n\\n[title]Fondements scientifiques[/title]\\nCet indice diffère du modèle finlandais de croissance des moisissures, qui utilise une échelle de 0 à 6, l’historique d’exposition et les caractéristiques des matériaux.\\n[li][link url=https://research.tuni.fi/buildingphysics/finnish-mould-growth-model/]Finnish mould growth model[/link][/li][li][link url=https://bwk.kuleuven.be/bwf/projects/annex41/protected/data/VTT%20Oct%202007%20Paper%20A41-T4-Fin-07-1.pdf]VTT (2007)[/link][/li]",
+      "de": "Schätzt, wie günstig die aktuellen Bedingungen an diesem Sensor für Schimmelwachstum sind. Der Index erkennt keinen Schimmel. Wachstum hängt auch von Dauer, Materialien und Oberflächenbedingungen ab.\\n\\nEin sinkender Wert bedeutet nicht, dass vorhandener Schimmel verschwunden ist. Kältere Oberflächen können eine höhere relative Feuchtigkeit aufweisen als die Luft am Sensor. Ein niedriger Wert schließt Schimmel an anderen Stellen nicht aus.\\n\\n[title]Den Index verstehen[/title]\\nDer Ruuvi-Index reicht von [b]0 bis 100[/b]. Höhere Werte bedeuten günstigere Wachstumsbedingungen. Er ist keine Wahrscheinlichkeit, Gesundheitsbewertung oder Schätzung des angesammelten Schimmelwachstums. Kurze Feuchtigkeitsspitzen und anhaltende Feuchtigkeit können denselben aktuellen Wert ergeben. Das Verlaufsdiagramm zeigt die Dauer.\\n\\nDer Referenzwert für die Feuchtigkeit stammt aus der Holzforschung. Skala und Farbklassen sind Produktentscheidungen von Ruuvi, keine validierte Schimmelrisikoskala. Bei 20 °C ergeben 60 % relative Feuchtigkeit den Wert 0, 70 % den Wert 25, 80 % den Wert 50 und 90 % den Wert 75.\\n\\n[title]Maßnahmen[/title]\\nBeobachten Sie dauerhaft erhöhte Werte, reduzieren Sie überschüssige Feuchtigkeit und untersuchen Sie anhaltende Nässe. Platzieren Sie den Sensor nahe dem zu überwachenden Bereich und halten Sie seine Lüftungsöffnungen frei.\\n\\n[title]Wissenschaftlicher Hintergrund[/title]\\nDieser Index unterscheidet sich vom finnischen Schimmelwachstumsmodell, das eine Skala von 0–6, den Expositionsverlauf und Materialeigenschaften verwendet.\\n[li][link url=https://research.tuni.fi/buildingphysics/finnish-mould-growth-model/]Finnish mould growth model[/link][/li][li][link url=https://bwk.kuleuven.be/bwf/projects/annex41/protected/data/VTT%20Oct%202007%20Paper%20A41-T4-Fin-07-1.pdf]VTT (2007)[/link][/li]",
+      "pl": "Szacuje, jak bardzo aktualne warunki przy tym czujniku sprzyjają rozwojowi pleśni. Nie wykrywa pleśni. Rozwój zależy również od czasu trwania warunków, materiałów i warunków na powierzchni.\\n\\nSpadek wyniku nie oznacza, że istniejąca pleśń zniknęła. Chłodniejsze powierzchnie mogą mieć wyższą wilgotność względną niż powietrze przy czujniku. Niski wynik nie wyklucza pleśni w innych miejscach.\\n\\n[title]Znaczenie wskaźnika[/title]\\nWskaźnik Ruuvi obejmuje zakres [b]0–100[/b]. Wyższe wartości oznaczają warunki bardziej sprzyjające rozwojowi. Nie jest to prawdopodobieństwo, ocena zdrowotna ani szacunek skumulowanego wzrostu pleśni. Krótkie skoki wilgotności i długotrwała wilgoć mogą dawać ten sam bieżący wynik. Czas trwania warunków można sprawdzić na wykresie historii.\\n\\nReferencyjny próg wilgotności pochodzi z badań drewna. Skala i kolory są decyzjami produktowymi Ruuvi, a nie zweryfikowaną skalą ryzyka pleśni. Przy 20°C wilgotność względna 60% daje 0, 70% daje 25, 80% daje 50, a 90% daje 75.\\n\\n[title]Możliwe działania[/title]\\nObserwuj utrzymujące się podwyższone wartości, ogranicz nadmiar wilgoci i zbadaj przyczynę długotrwałego zawilgocenia. Umieść czujnik blisko monitorowanego obszaru, pozostawiając otwory wentylacyjne odsłonięte.\\n\\n[title]Podstawy naukowe[/title]\\nWskaźnik ten różni się od fińskiego modelu wzrostu pleśni, który wykorzystuje skalę 0–6, historię warunków i właściwości materiałów.\\n[li][link url=https://research.tuni.fi/buildingphysics/finnish-mould-growth-model/]Finnish mould growth model[/link][/li][li][link url=https://bwk.kuleuven.be/bwf/projects/annex41/protected/data/VTT%20Oct%202007%20Paper%20A41-T4-Fin-07-1.pdf]VTT (2007)[/link][/li]"
     }
   ]
 }
