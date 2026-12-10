@@ -1,0 +1,210 @@
+{
+  "measurementTemperature": {
+    "en": "Temperature",
+    "fi": "Lämpötila",
+    "sv": "Temperatur",
+    "de": "Temperatur",
+    "fr": "Température",
+    "pl": "Temperatura"
+  },
+  "measurementPressure": {
+    "en": "Air pressure",
+    "fi": "Ilmanpaine",
+    "sv": "Lufttryck",
+    "de": "Luftdruck",
+    "fr": "Pression de l'air",
+    "pl": "Ciśnienie powietrza"
+  },
+  "measurementHumidity": {
+    "en": "Relative humidity",
+    "fi": "Suhteellinen kosteus",
+    "sv": "Relativ luftfuktighet",
+    "de": "Relative Luftfeuchtigkeit",
+    "fr": "Humidité relative",
+    "pl": "Wilgotność względna"
+  },
+  "measurementHumidityAbsolute": {
+    "en": "Absolute humidity",
+    "fi": "Absoluuttinen kosteus",
+    "sv": "Absolut luftfuktighet",
+    "de": "Absolute Luftfeuchtigkeit",
+    "fr": "Humidité absolue",
+    "pl": "Wilgotność bezwzględna"
+  },
+  "measurementDewPoint": {
+    "en": "Dew point",
+    "fi": "Kastepiste",
+    "sv": "Daggpunkt",
+    "de": "Taupunkt",
+    "fr": "Point de rosée",
+    "pl": "Punkt rosy"
+  },
+  "measurementSignal": {
+    "en": "Signal strength",
+    "fi": "Signaalin voimakkuus",
+    "sv": "Signalstyrka",
+    "de": "Signalstärke",
+    "fr": "Puissance du signal",
+    "pl": "Moc sygnału"
+  },
+  "measurementBattery": {
+    "en": "Battery voltage",
+    "fi": "Paristojännite",
+    "sv": "Batterispänning",
+    "de": "Batteriespannung",
+    "fr": "Tension de la pile",
+    "pl": "Napięcie baterii"
+  },
+  "measurementLuminosity": {
+    "en": "Light level",
+    "fi": "Valaistustaso",
+    "sv": "Belysningsnivå",
+    "de": "Beleuchtungsstärke",
+    "fr": "Niveau d’éclairement",
+    "pl": "Poziom oświetlenia"
+  },
+  "measurementVoc": {
+    "en": "VOC index",
+    "fi": "VOC-indeksi",
+    "sv": "VOC-index",
+    "de": "VOC-Index",
+    "fr": "Indice COV",
+    "pl": "Indeks LZO"
+  },
+  "measurementCo2": {
+    "en": "Carbon dioxide",
+    "fi": "Hiilidioksidi",
+    "sv": "Koldioxid",
+    "de": "Kohlendioxid",
+    "fr": "Dioxyde de carbone",
+    "pl": "Dwutlenek węgla"
+  },
+  "measurementSound": {
+    "en": "Sound",
+    "fi": "Ääni",
+    "sv": "Ljud",
+    "de": "Ton",
+    "fr": "Son",
+    "pl": "Dźwięk"
+  },
+  "measurementSoundInstant": {
+    "en": "Sound real time",
+    "fi": "Ääni reaaliajassa",
+    "sv": "Ljud i realtid",
+    "de": "Ton in Echtzeit",
+    "fr": "Son en temps réel",
+    "pl": "Dźwięk w czasie rzeczywistym"
+  },
+  "measurementSoundAverage": {
+    "en": "Sound average",
+    "fi": "Äänen keskiarvo",
+    "sv": "Genomsnittligt ljud",
+    "de": "Durchschnittlicher Ton",
+    "fr": "Son moyen",
+    "pl": "Średni dźwięk"
+  },
+  "measurementSoundPeak": {
+    "en": "Sound peak",
+    "fi": "Äänen huippuarvo",
+    "sv": "Ljudtopp",
+    "de": "Tonspitze",
+    "fr": "Pic sonore",
+    "pl": "Szczyt dźwięku"
+  },
+  "measurementNox": {
+    "en": "NOx index",
+    "fi": "NOx-indeksi",
+    "sv": "NOx-index",
+    "de": "NOx-Index",
+    "fr": "Indice NOx",
+    "pl": "Indeks NOx"
+  },
+  "measurementPm10": {
+    "en": "PM1",
+    "fi": "PM1",
+    "sv": "PM1",
+    "de": "PM1",
+    "fr": "PM1",
+    "pl": "PM1"
+  },
+  "measurementPm25": {
+    "en": "PM2.5",
+    "fi": "PM2.5",
+    "sv": "PM2.5",
+    "de": "PM2.5",
+    "fr": "PM2.5",
+    "pl": "PM2.5"
+  },
+  "measurementPm40": {
+    "en": "PM4",
+    "fi": "PM4",
+    "sv": "PM4",
+    "de": "PM4",
+    "fr": "PM4",
+    "pl": "PM4"
+  },
+  "measurementPm100": {
+    "en": "PM10",
+    "fi": "PM10",
+    "sv": "PM10",
+    "de": "PM10",
+    "fr": "PM10",
+    "pl": "PM10"
+  },
+  "measurementAqi": {
+    "en": "Air quality",
+    "fi": "Ilmanlaatu",
+    "sv": "Luftkvalitet",
+    "de": "Luftqualität",
+    "fr": "Qualité de l'air",
+    "pl": "Jakość powietrza"
+  },
+  "aboveLimit": {
+    "en": "{{measurement}} is above {{threshold}}",
+    "fi": "{{measurement}} on yli {{threshold}}",
+    "sv": "{{measurement}} är över {{threshold}}",
+    "de": "{{measurement}} liegt über {{threshold}}",
+    "fr": "{{measurement}} dépasse {{threshold}}",
+    "pl": "{{measurement}} powyżej {{threshold}}"
+  },
+  "belowLimit": {
+    "en": "{{measurement}} is below {{threshold}}",
+    "fi": "{{measurement}} on alle {{threshold}}",
+    "sv": "{{measurement}} är under {{threshold}}",
+    "de": "{{measurement}} liegt unter {{threshold}}",
+    "fr": "{{measurement}} est sous {{threshold}}",
+    "pl": "{{measurement}} poniżej {{threshold}}"
+  },
+  "withinLimits": {
+    "en": "{{measurement}} is back within limits",
+    "fi": "{{measurement}} on taas raja-arvojen sisällä",
+    "sv": "{{measurement}} är åter inom gränserna",
+    "de": "{{measurement}} liegt wieder im Grenzbereich",
+    "fr": "{{measurement}} est de nouveau dans les limites",
+    "pl": "{{measurement}} znów w granicach limitów"
+  },
+  "unitMinutes": {
+    "en": "minutes",
+    "fi": "min",
+    "sv": "min",
+    "de": "min",
+    "fr": "min",
+    "pl": "min"
+  },
+  "unitIndex": {
+    "en": "points",
+    "fi": "pistettä",
+    "sv": "poäng",
+    "de": "Punkte",
+    "fr": "points",
+    "pl": "pkt"
+  },
+  "reading": {
+    "en": "Reading: {{value}}",
+    "fi": "Lukema: {{value}}",
+    "sv": "Mätvärde: {{value}}",
+    "de": "Messwert: {{value}}",
+    "fr": "Mesure : {{value}}",
+    "pl": "Odczyt: {{value}}"
+  }
+}
