@@ -24,12 +24,12 @@
     "pl": "{{condition}}"
   },
   "buttonNote": {
-    "en": "Check the latest readings and history:",
-    "fi": "Katso uusimmat mittaukset ja historia:",
-    "sv": "Se de senaste mätvärdena och historiken:",
-    "de": "Sehen Sie die neuesten Messwerte und den Verlauf:",
+    "en": "View the latest readings and history:",
+    "fi": "Katso tuoreimmat mittaustulokset ja historia:",
+    "sv": "Visa de senaste mätvärdena och historiken:",
+    "de": "Sehen Sie sich die neuesten Messwerte und den Verlauf an:",
     "fr": "Consultez les dernières mesures et l’historique :",
-    "pl": "Sprawdź najnowsze odczyty i historię:"
+    "pl": "Zobacz najnowsze odczyty i historię:"
   },
   "button": {
     "en": "Open in Ruuvi Station",
@@ -40,12 +40,12 @@
     "pl": "Otwórz w Ruuvi Station"
   },
   "footer": {
-    "en": "You received this email because alerts are enabled for {{sensorName}}.",
-    "fi": "Sait tämän sähköpostin, koska anturin {{sensorName}} hälytykset ovat käytössä.",
-    "sv": "Du fick detta mejl eftersom larm är aktiverade för {{sensorName}}.",
-    "de": "Sie erhalten diese E-Mail, weil Alarme für {{sensorName}} aktiviert sind.",
-    "fr": "Vous recevez cet e-mail car les alertes sont activées pour {{sensorName}}.",
-    "pl": "Otrzymujesz tę wiadomość, ponieważ alerty dla {{sensorName}} są włączone."
+    "en": "You received this message because you enabled an alert for the sensor {{sensorName}}.",
+    "fi": "Sait tämän viestin, koska olet aktivoinut hälytyksen anturille {{sensorName}}.",
+    "sv": "Du fick det här meddelandet eftersom du har aktiverat ett larm för sensorn {{sensorName}}.",
+    "de": "Sie haben diese Nachricht erhalten, weil Sie einen Alarm für den Sensor {{sensorName}} aktiviert haben.",
+    "fr": "Vous avez reçu ce message parce que vous avez activé une alerte pour le capteur {{sensorName}}.",
+    "pl": "Otrzymujesz tę wiadomość, ponieważ masz włączony alert dla czujnika {{sensorName}}."
   },
   "settingsLink": {
     "en": "View sensor and alert settings",
@@ -81,19 +81,19 @@
   },
   "title": {
     "en": "Alert resolved",
-    "fi": "Hälytys päättynyt",
-    "sv": "Larm återställt",
-    "de": "Alarm beendet",
+    "fi": "Hälytys on ratkaistu",
+    "sv": "Larmet har lösts",
+    "de": "Alarm behoben",
     "fr": "Alerte résolue",
-    "pl": "Alert zakończony"
+    "pl": "Alert rozwiązany"
   },
   "timeLabel": {
     "en": "Resolved at",
-    "fi": "Päättynyt",
-    "sv": "Återställt",
-    "de": "Beendet am",
-    "fr": "Résolue le",
-    "pl": "Zakończono"
+    "fi": "Ratkaistu",
+    "sv": "Löst",
+    "de": "Behoben",
+    "fr": "Résolue",
+    "pl": "Rozwiązany"
   },
   "readingLabel": {
     "en": "Reading when resolved",
