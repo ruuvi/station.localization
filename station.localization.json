@@ -14064,12 +14064,12 @@
       "ident_ios": "",
       "ident_android": "",
       "ident_webui": "demo_description",
-      "en": "Explore 3 years of sample data and try changing the settings. Your changes are temporary.",
-      "fi": "Tutustu kolmen vuoden esimerkkidataan ja kokeile muuttaa asetuksia. Muutoksesi ovat tilapäisiä.",
-      "sv": "Utforska tre års exempeldata och prova att ändra inställningarna. Dina ändringar är tillfälliga.",
-      "fr": "Explorez trois ans de données d’exemple et essayez de modifier les paramètres. Vos modifications sont temporaires.",
-      "de": "Erkunden Sie Beispieldaten aus drei Jahren und probieren Sie verschiedene Einstellungen aus. Ihre Änderungen sind vorübergehend.",
-      "pl": "Przejrzyj przykładowe dane z trzech lat i wypróbuj różne ustawienia. Twoje zmiany są tymczasowe."
+      "en": "Explore 3 years of sample sensor data. Feel free to experiment, your changes are temporary.",
+      "fi": "Tutustu demoanturien mittauksiin kolmelta vuodelta. Kokeile rohkeasti, sillä muutoksesi ovat tilapäisiä.",
+      "sv": "Utforska tre års mätdata från demosensorerna. Prova dig gärna fram. Dina ändringar är tillfälliga.",
+      "fr": "Explorez trois ans de relevés de nos capteurs virtuels. Faites des essais en toute liberté, vos modifications sont temporaires.",
+      "de": "Erkunden Sie die Messdaten der Demosensoren aus drei Jahren. Probieren Sie ruhig alles aus, Ihre Änderungen sind nur vorübergehend.",
+      "pl": "Przejrzyj przykładowe odczyty czujników z trzech lat. Śmiało eksperymentuj, Twoje zmiany są tymczasowe."
     },
     {
       "ident_ios": "",
