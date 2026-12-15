@@ -14092,6 +14092,28 @@
       "fr": "Boutique",
       "de": "Shop",
       "pl": "Sklep"
+    },
+     {
+      "ident_ios": "alert_notification_mould_risk_high_threshold",
+      "ident_android": "alert_notification_mould_risk_high_threshold",
+      "ident_webui": "",
+      "en": "Mould risk index is above {%@^%1$s}",
+      "fi": "Homeriskin indeksi on yli {%@^%1$s}",
+      "sv": "Mögelriskindex är över {%@^%1$s}",
+      "fr": "Indice de risque de moisissure est supérieur à {%@^%1$s}",
+      "de": "Schimmelrisikoindex liegt über {%@^%1$s}",
+      "pl": "Wskaźnik ryzyka pleśni przekracza {%@^%1$s}"
+    },
+    {
+      "ident_ios": "alert_notification_mould_risk_low_threshold",
+      "ident_android": "alert_notification_mould_risk_low_threshold",
+      "ident_webui": "",
+      "en": "Mould risk index is below {%@^%1$s}",
+      "fi": "Homeriskin indeksi on alle {%@^%1$s}",
+      "sv": "Mögelriskindex är under {%@^%1$s}",
+      "fr": "Indice de risque de moisissure est inférieur à {%@^%1$s}",
+      "de": "Schimmelrisikoindex liegt unter {%@^%1$s}",
+      "pl": "Wskaźnik ryzyka pleśni jest poniżej {%@^%1$s}"
     }
   ]
 }
