@@ -1629,6 +1629,50 @@
       "pl": "Otwórz ustawienia i stuknij Język, aby zmienić język aplikacji.\n\nJeśli nie widzisz opcji Język w ustawieniach, upewnij się, że w ustawieniach systemowych dodano co najmniej jeden preferowany język: Ustawienia -> Ogólne -> Język i region."
     },
     {
+      "ident_ios": "Settings.Language.ProfileMismatch.title",
+      "ident_android": "",
+      "ident_webui": "",
+      "en": "Profile language updated",
+      "fi": "Profiilin kieli vaihtui",
+      "sv": "Profilspråket har ändrats",
+      "fr": "Langue du profil mise à jour",
+      "de": "Profilsprache geändert",
+      "pl": "Zmieniono język profilu"
+    },
+    {
+      "ident_ios": "Settings.Language.ProfileMismatch.message",
+      "ident_android": "",
+      "ident_webui": "",
+      "en": "Your Ruuvi profile language is %@, but the app language is %@. Open Settings to change the app language.",
+      "fi": "Ruuvi-profiilisi kieli on %@, mutta sovelluksen kieli on %@. Voit vaihtaa sovelluksen kielen asetuksissa.",
+      "sv": "Språket i din Ruuvi-profil är %@, men appens språk är %@. Öppna Inställningar för att ändra appens språk.",
+      "fr": "La langue de votre profil Ruuvi est « %@ », mais celle de l’app est « %@ ». Ouvrez Réglages pour changer la langue de l’app.",
+      "de": "In Ihrem Ruuvi-Profil ist %@ ausgewählt, in der App jedoch %@. Öffnen Sie die Einstellungen, um die App-Sprache zu ändern.",
+      "pl": "Język Twojego profilu Ruuvi to %@, a język aplikacji to %@. Otwórz Ustawienia, aby zmienić język aplikacji."
+    },
+    {
+      "ident_ios": "Settings.Language.ProfileMismatch.change",
+      "ident_android": "",
+      "ident_webui": "",
+      "en": "Change",
+      "fi": "Vaihda",
+      "sv": "Ändra",
+      "fr": "Modifier",
+      "de": "Ändern",
+      "pl": "Zmień"
+    },
+    {
+      "ident_ios": "Settings.Language.ProfileMismatch.keep",
+      "ident_android": "",
+      "ident_webui": "",
+      "en": "Keep %@",
+      "fi": "Pidä %@",
+      "sv": "Behåll %@",
+      "fr": "Garder « %@ »",
+      "de": "%@ beibehalten",
+      "pl": "Pozostaw %@"
+    },
+    {
       "ident_ios": "Settings.Label.Defaults",
       "ident_android": "",
       "ident_webui": "",
